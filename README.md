@@ -1,25 +1,59 @@
-# One Day in Tunisia
+# Tunisia in My Hands 🇹🇳
 
-A hand-controlled journey: morning in Sidi Bou Said, noon at El Jem, sunset in the Sahara, night with jasmine. Python, webcam, CPU only.
+A hand-controlled journey through Tunisia. Open a star portal with your hand and travel across all 24 governorates, from Sidi Bou Said in the morning, to El Jem at noon, the Sahara at sunset, and a jasmine night at the end. Every place has bilingual captions in English and Arabic.
+
+Python, webcam, CPU only. No GPU needed.
 
 ## Run (Windows, Python 3.12)
+
 Double-click `run.bat`, or:
 
-    py -3.12 -m venv .venv
-    .venv\Scripts\python -m pip install -r requirements.txt
-    .venv\Scripts\python main.py
+```
+py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python main.py
+```
+
+The hand model downloads automatically on the first run.
 
 ## Gestures and keys
+
 | Action | Result |
 |---|---|
 | L with one hand | open the star portal |
 | Fist with the other hand | boom, next world (after night it closes) |
 | Move the other hand left or right, not in a fist | spin the world |
-| R / Space / C | record / next / restart |
-| T / D / Q | captions / hand dots / quit |
 
-| N / B | next / previous place |
+| Key | Result |
+|---|---|
+| R | start / stop recording |
+| Space or N | next place |
+| B | previous place |
+| C | restart |
 | A | automatic tour, 8 seconds per place |
+| T | show / hide captions |
+| D | show / hide hand dots |
+| Q | quit |
 
 ## The tour
-24 governorates, north to south, each with one well-known place, then a jasmine finale. The list and texts are in `places.py`; edit them freely.
+
+24 governorates, north to south, each with one well-known place, then a jasmine finale. The list and texts are in `places.py` (English) and `arabic_text.py` (Arabic). Edit them freely.
+
+## Resources
+
+- [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) - hand tracking
+- [OpenCV Python](https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html) - camera and drawing
+- [Pillow](https://pillow.readthedocs.io/) - text rendering
+- [arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper) and [python-bidi](https://github.com/MeirKriheli/python-bidi) - correct Arabic letters and right-to-left order
+- [NumPy](https://numpy.org/doc/)
+
+## Support the project
+
+If you enjoyed this project:
+
+- ⭐ **Star this repo** on GitHub. It helps a lot and takes one second.
+- 👤 **Follow me on GitHub** for more computer vision and creative coding projects.
+- 💼 **Connect with me on LinkedIn:** [Imen Selmi](https://www.linkedin.com/in/imen-selmi/)
+- 🍴 Fork it, add your own city or country, and share what you make.
+
+Made with ❤️ in Tunisia by Imen Selmi.
