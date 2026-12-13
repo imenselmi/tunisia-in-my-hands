@@ -4,6 +4,14 @@ A hand-controlled journey through Tunisia. Open a star portal with your hand and
 
 Python, webcam, CPU only. No GPU needed.
 
+# What is this?
+
+Tunisia in My Hands is an interactive computer vision project. Your webcam watches your hands, and your hands control a small floating 3D world drawn on top of your own video. Make an "L" to open a star portal, close your other hand into a fist to explode into the next place, and move your hand to spin the world. Each stop is one of Tunisia's 24 governorates with a short English and Arabic caption, and the tour ends with a jasmine finale.
+
+It is made for storytelling videos: press R to record the screen, or A for an automatic tour.
+
+Everything runs on a normal laptop CPU. There is no game engine, no 3D library and no GPU. The 3D worlds are drawn by hand with a few lines of math.
+
 ## Run (Windows, Python 3.12)
 
 Double-click `run.bat`, or:
